@@ -1,4 +1,3 @@
-[![en](https://img.shields.io/badge/lang-en-blue.svg)](how-to-work.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-red.svg)](how-to-work.ja.md)
 
 # How to create widgets in Zoho CRM?

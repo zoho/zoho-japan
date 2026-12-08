@@ -1,5 +1,4 @@
 
-[![en](https://img.shields.io/badge/lang-en-blue.svg)](README.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-red.svg)](README.md)
 
 # Add Note to Selected Records

@@ -1,4 +1,3 @@
-[![ja](https://img.shields.io/badge/lang-ja-red.svg)](README.ja.md)
 [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.en.md)
 
 > **お知らせ**：当社は、お客様により充実したサポート情報を迅速に提供するため、本ページのコンテンツは機械翻訳を用いて日本語に翻訳しています。正確かつ最新のサポート情報をご覧いただくには、本内容の英語版を参照してください。
@@ -18,15 +17,3 @@
 - 選択した連絡先の郵送先住所から、配送先住所フィールドを自動入力します。
 - 各住所をコピーする前に確認ダイアログを表示し、選択的な入力を可能にします。
 - カスタムモジュールの作成・編集・複製ページで動作します。
-
-# スクリーンショット
-
-![Screen 1](media/Screen-1.png)
-
-
-
-![Screen 2](media/Screen-2.png)
-
-# 関連リンク
-
-セットアップおよび設定手順については、[configuration.ja.md](configuration.ja.md) を参照してください。

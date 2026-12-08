@@ -1,5 +1,4 @@
 [![ja](https://img.shields.io/badge/lang-ja-red.svg)](configuration.ja.md)
-[![en](https://img.shields.io/badge/lang-en-red.svg)](configuration.en.md)
 
 # Populate Contact Address in Custom Module.
 

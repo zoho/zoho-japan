@@ -1,5 +1,4 @@
-[![ja](https://img.shields.io/badge/lang-ja-blue.svg)](how-to-work.ja.md)
-[![en](https://img.shields.io/badge/lang-en-red.svg)](how-to-work.en.md)
+[![en](https://img.shields.io/badge/lang-en-blue.svg)](how-to-work.en.md)
 
 > **お知らせ**：当社は、お客様により充実したサポート情報を迅速に提供するため、本ページのコンテンツは機械翻訳を用いて日本語に翻訳しています。正確かつ最新のサポート情報をご覧いただくには、本内容の英語版を参照してください。
 

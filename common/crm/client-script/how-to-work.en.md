@@ -1,4 +1,3 @@
-[![en](https://img.shields.io/badge/lang-en-blue.svg)](how-to-work.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-red.svg)](how-to-work.ja.md)
 
 1. Go to `Setup > Developer Hub > Client Script`.

@@ -1,4 +1,3 @@
-[![en](https://img.shields.io/badge/lang-en-blue.svg)](configuration.en.md)
 [![ja](https://img.shields.io/badge/lang-ja-red.svg)](configuration.ja.md)
 
 1. Go to `Setup > Module` and select the desired module.

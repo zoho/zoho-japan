@@ -1,4 +1,3 @@
-[![ja](https://img.shields.io/badge/lang-ja-red.svg)](README.md)
 [![en](https://img.shields.io/badge/lang-en-blue.svg)](README.en.md)
 
 > **お知らせ**：当社は、お客様により充実したサポート情報を迅速に提供するため、本ページのコンテンツは機械翻訳を用いて日本語に翻訳しています。正確かつ最新のサポート情報をご覧いただくには、本内容の英語版を参照してください。
@@ -19,3 +18,5 @@
 ### CRM
 
 - [カスタムモジュールへの連絡先住所の自動入力](crm/client-script/populate-contact-address-in-custom-module)
+- [選択したレコードに一括でノートを追加](crm/client-script/add-notes)
+- [ポータルユーザー向けボタンの無効化](crm/client-script/disable-button-for-portal-users)
