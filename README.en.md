@@ -1,4 +1,4 @@
-[![ja](https://img.shields.io/badge/lang-ja-red.svg)](README.ja.md)
+[![ja](https://img.shields.io/badge/lang-ja-red.svg)](README.md)
 
 # Zoho Japan
 
